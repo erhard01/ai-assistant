@@ -1,0 +1,56 @@
+{
+  "level": 3,
+  "use": "personal",
+  "core": "daily routine ticks (read, pills, English) and the Instagram opens earned for tomorrow, 5 to 10; today's limit to set in Opal",
+  "asked": "",
+  "theme": false,
+  "build": "meds",
+  "things": ["ticket roll", "arcade tokens", "signed contract", "screen-time meter", "coin slot", "parking meter"],
+  "ideas": [
+    {
+      "name": "Ticket strip",
+      "body": "row of 10 ticket stubs on deep navy; 5 base tickets in lilac, 5 earnable turn coral as tasks are done",
+      "holds": "lit tickets = Instagram opens earned for tomorrow, big number beside them",
+      "detail": "no logo, no perforation texture",
+      "own": false,
+      "ground": "#1C1F3A, #FF7A59, #B9B4F0, #FFFFFF, dark #14162B",
+      "type": "rounded",
+      "rows": "empty ring, task name, small '+2' worth on the right",
+      "fit": 5
+    },
+    {
+      "name": "Contract clauses",
+      "body": "white card with numbered clauses, a coral signature line fills when all are done",
+      "holds": "clauses = tasks, signature = full deal, number top right = opens",
+      "detail": "no paper texture or seal",
+      "own": false,
+      "ground": "#FFFFFF, #1A1A1A, #E4572E, #8A8A8A, dark #161616",
+      "type": "default",
+      "rows": "clause number, task name, box",
+      "fit": 4
+    },
+    {
+      "name": "Allowance meter",
+      "body": "half arc from 5 to 10 on deep teal, filled to the earned value",
+      "holds": "arc length = opens tomorrow; checklist under it",
+      "detail": "no dial ticks or needle shine",
+      "own": false,
+      "ground": "#0F3B3A, #3DDBB0, #FFFFFF, #87A8A4, dark #0A2A29",
+      "type": "rounded",
+      "rows": "check, name",
+      "fit": 3
+    },
+    {
+      "name": "Plain card",
+      "body": "white card, black ink, gray meta, one coral accent on checks and the number",
+      "holds": "big number = opens tomorrow, list of 3 ticks",
+      "detail": "no shapes at all",
+      "own": false,
+      "ground": "#FFFFFF, #111111, #E8603C, #8E8E93, dark #1C1C1E",
+      "type": "default",
+      "rows": "ring, name",
+      "fit": 4,
+      "calm": true
+    }
+  ]
+}
